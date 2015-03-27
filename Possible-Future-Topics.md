@@ -2,13 +2,13 @@
 * Accessible JavaScript
 * ARIA for web applications
 * Accessible Mobile App development
-* date pickers
-* tab panels
-* tree controls
-* modal dialogs
-* address/contact information
-* autocomplete/tagging in text fields (like Twitter/Facebook)
-* icon fonts
+* Date picker
+* Tab panel
+* Tree control
+* Modal dialog
+* Address/contact information
+* Autocomplete/tagging in text fields (like Twitter/Facebook)
+* Icon fonts
 * SVG
-* infographics
-* shopping cart
+* Infographic
+* Shopping cart
