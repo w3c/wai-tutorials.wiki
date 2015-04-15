@@ -107,7 +107,7 @@
 * Wording changes throughout the page
 
 
-## In-page Navigation (minor/medium/major changes)
+## In-page Navigation (medium changes)
 
 **Sources:**
 
@@ -121,8 +121,10 @@
 
 **Technical Changes:**
 
-* …
+* Clarified skip-link usage
+* Revamped the example to reflect the nav before content use case
+* Added a nav element with `aria-label` to reenforce the patterns we added before.
 
 **Editorial Edits:**
 
-* …
+* Some minor changes
