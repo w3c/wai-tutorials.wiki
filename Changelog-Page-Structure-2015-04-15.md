@@ -41,6 +41,27 @@
 
 * Complete rewrite of the page to simplify the content
 
+## Headings (medium changes)
+
+**Sources:**
+
+* [New Version](http://w3c.github.io/wai-tutorials/page-structure/headings/)
+* [Old Version](http://w3.org/wai/tutorials/page-structure/headings/)
+
+**Changes:**
+
+* [Text-only Diff](https://yatil.net/tools/diff/?old=https%3A%2F%2Fraw.githubusercontent.com%2Fw3c%2Fwai-tutorials%2F4f1eda3%2Fsource%2Fpage-structure%2Fheadings.html.erb.md&new=https%3A%2F%2Fraw.githubusercontent.com%2Fw3c%2Fwai-tutorials%2Fmaster%2Fsource%2Fpage-structure%2Fheadings.html.erb.md)
+* [Rendered HTML Diff](http://services.w3.org/htmldiff?doc1=http%3A%2F%2Fwww.w3.org%2FWAI%2Ftutorials%2Fpage-structure%2Fheadings%2F&doc2=http%3A%2F%2Fw3c.github.io%2Fwai-tutorials%2Fpage-structure%2Fheadings%2F)
+
+**Technical Changes:**
+
+* Added an example for a page structure where h1 is not the first heading of the document.
+
+**Editorial Edits:**
+
+* Some wording changes to have the text flow better
+
+
 ## source/page-structure/content.html.erb.md (minor/medium/major changes)
 
 **Sources:**
@@ -62,25 +83,6 @@
 * …
 
 
-## source/page-structure/headings.html.erb.md (minor/medium/major changes)
-
-**Sources:**
-
-* [New Version](http://w3c.github.io/wai-tutorials/page-structure/headings/)
-* [Old Version](http://w3.org/wai/tutorials/page-structure/headings/)
-
-**Changes:**
-
-* [Text-only Diff](https://yatil.net/tools/diff/?old=https%3A%2F%2Fraw.githubusercontent.com%2Fw3c%2Fwai-tutorials%2F4f1eda3%2Fsource%2Fpage-structure%2Fheadings.html.erb.md&new=https%3A%2F%2Fraw.githubusercontent.com%2Fw3c%2Fwai-tutorials%2Fmaster%2Fsource%2Fpage-structure%2Fheadings.html.erb.md)
-* [Rendered HTML Diff](http://services.w3.org/htmldiff?doc1=http%3A%2F%2Fwww.w3.org%2FWAI%2Ftutorials%2Fpage-structure%2Fheadings%2F&doc2=http%3A%2F%2Fw3c.github.io%2Fwai-tutorials%2Fpage-structure%2Fheadings%2F)
-
-**Technical Changes:**
-
-* …
-
-**Editorial Edits:**
-
-* …
 
 
 ## source/page-structure/in-page-navigation.html.erb.md (minor/medium/major changes)
