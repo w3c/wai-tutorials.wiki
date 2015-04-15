@@ -83,28 +83,7 @@
 
 * Rewording and minor corrections throughout the page.
 
-## source/page-structure/in-page-navigation.html.erb.md (minor/medium/major changes)
-
-**Sources:**
-
-* [New Version](http://w3c.github.io/wai-tutorials/page-structure/in-page-navigation/)
-* [Old Version](http://w3.org/wai/tutorials/page-structure/in-page-navigation/)
-
-**Changes:**
-
-* [Text-only Diff](https://yatil.net/tools/diff/?old=https%3A%2F%2Fraw.githubusercontent.com%2Fw3c%2Fwai-tutorials%2Fc75ad85%2Fsource%2Fpage-structure%2Fin-page-navigation.html.erb.md&new=https%3A%2F%2Fraw.githubusercontent.com%2Fw3c%2Fwai-tutorials%2Fmaster%2Fsource%2Fpage-structure%2Fin-page-navigation.html.erb.md)
-* [Rendered HTML Diff](http://services.w3.org/htmldiff?doc1=http%3A%2F%2Fwww.w3.org%2FWAI%2Ftutorials%2Fpage-structure%2Fin-page-navigation%2F&doc2=http%3A%2F%2Fw3c.github.io%2Fwai-tutorials%2Fpage-structure%2Fin-page-navigation%2F)
-
-**Technical Changes:**
-
-* …
-
-**Editorial Edits:**
-
-* …
-
-
-## source/page-structure/styling.html.erb.md (minor/medium/major changes)
+## Styling (medium changes)
 
 **Sources:**
 
@@ -115,6 +94,30 @@
 
 * [Text-only Diff](https://yatil.net/tools/diff/?old=https%3A%2F%2Fraw.githubusercontent.com%2Fw3c%2Fwai-tutorials%2Fd666fc8%2Fsource%2Fpage-structure%2Fstyling.html.erb.md&new=https%3A%2F%2Fraw.githubusercontent.com%2Fw3c%2Fwai-tutorials%2Fmaster%2Fsource%2Fpage-structure%2Fstyling.html.erb.md)
 * [Rendered HTML Diff](http://services.w3.org/htmldiff?doc1=http%3A%2F%2Fwww.w3.org%2FWAI%2Ftutorials%2Fpage-structure%2Fstyling%2F&doc2=http%3A%2F%2Fw3c.github.io%2Fwai-tutorials%2Fpage-structure%2Fstyling%2F)
+
+**Technical Changes:**
+
+* Added note that not all margins, paddings and borders should be defined in em to avoid unreadability for people with low vision.
+* Add section with general information on chosing a good line-height.
+* Add note to line-length section, that clarifies that this is an AAA requirement.
+
+**Editorial Edits:**
+
+* Replaced visual clarity paragraphs on the top with a clearer and tersified intro sentence.
+* Wording changes throughout the page
+
+
+## In-page Navigation (minor/medium/major changes)
+
+**Sources:**
+
+* [New Version](http://w3c.github.io/wai-tutorials/page-structure/in-page-navigation/)
+* [Old Version](http://w3.org/wai/tutorials/page-structure/in-page-navigation/)
+
+**Changes:**
+
+* [Text-only Diff](https://yatil.net/tools/diff/?old=https%3A%2F%2Fraw.githubusercontent.com%2Fw3c%2Fwai-tutorials%2Fc75ad85%2Fsource%2Fpage-structure%2Fin-page-navigation.html.erb.md&new=https%3A%2F%2Fraw.githubusercontent.com%2Fw3c%2Fwai-tutorials%2Fmaster%2Fsource%2Fpage-structure%2Fin-page-navigation.html.erb.md)
+* [Rendered HTML Diff](http://services.w3.org/htmldiff?doc1=http%3A%2F%2Fwww.w3.org%2FWAI%2Ftutorials%2Fpage-structure%2Fin-page-navigation%2F&doc2=http%3A%2F%2Fw3c.github.io%2Fwai-tutorials%2Fpage-structure%2Fin-page-navigation%2F)
 
 **Technical Changes:**
 
