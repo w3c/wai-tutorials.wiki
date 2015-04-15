@@ -1,4 +1,4 @@
-## source/page-structure/index.html.erb.md (minor/medium/major changes)
+## Page Structure Concepts (major editorial changes)
 
 **Sources:**
 
@@ -9,6 +9,25 @@
 
 * [Text-only Diff](https://yatil.net/tools/diff/?old=https%3A%2F%2Fraw.githubusercontent.com%2Fw3c%2Fwai-tutorials%2F5bf682d%2Fsource%2Fpage-structure%2Findex.html.erb.md&new=https%3A%2F%2Fraw.githubusercontent.com%2Fw3c%2Fwai-tutorials%2Fmaster%2Fsource%2Fpage-structure%2Findex.html.erb.md)
 * [Rendered HTML Diff](http://services.w3.org/htmldiff?doc1=http%3A%2F%2Fwww.w3.org%2FWAI%2Ftutorials%2Fpage-structure%2F&doc2=http%3A%2F%2Fw3c.github.io%2Fwai-tutorials%2Fpage-structure%2F)
+
+***No*** **Technical Changes:**
+
+**Editorial Edits:**
+
+* Wording changes throughout the page
+* Restructured the “why is this important” section
+
+## source/page-structure/sections.html.erb.md (minor/medium/major changes)
+
+**Sources:**
+
+* [New Version](http://w3c.github.io/wai-tutorials/page-structure/sections/)
+* [Old Version](http://w3.org/wai/tutorials/page-structure/sections/)
+
+**Changes:**
+
+* [Text-only Diff](https://yatil.net/tools/diff/?old=https%3A%2F%2Fraw.githubusercontent.com%2Fw3c%2Fwai-tutorials%2Fecc47f6%2Fsource%2Fpage-structure%2Fsections.html.erb.md&new=https%3A%2F%2Fraw.githubusercontent.com%2Fw3c%2Fwai-tutorials%2Fmaster%2Fsource%2Fpage-structure%2Fsections.html.erb.md)
+* [Rendered HTML Diff](http://services.w3.org/htmldiff?doc1=http%3A%2F%2Fwww.w3.org%2FWAI%2Ftutorials%2Fpage-structure%2Fsections%2F&doc2=http%3A%2F%2Fw3c.github.io%2Fwai-tutorials%2Fpage-structure%2Fsections%2F)
 
 **Technical Changes:**
 
@@ -71,27 +90,6 @@
 
 * [Text-only Diff](https://yatil.net/tools/diff/?old=https%3A%2F%2Fraw.githubusercontent.com%2Fw3c%2Fwai-tutorials%2Fc75ad85%2Fsource%2Fpage-structure%2Fin-page-navigation.html.erb.md&new=https%3A%2F%2Fraw.githubusercontent.com%2Fw3c%2Fwai-tutorials%2Fmaster%2Fsource%2Fpage-structure%2Fin-page-navigation.html.erb.md)
 * [Rendered HTML Diff](http://services.w3.org/htmldiff?doc1=http%3A%2F%2Fwww.w3.org%2FWAI%2Ftutorials%2Fpage-structure%2Fin-page-navigation%2F&doc2=http%3A%2F%2Fw3c.github.io%2Fwai-tutorials%2Fpage-structure%2Fin-page-navigation%2F)
-
-**Technical Changes:**
-
-* …
-
-**Editorial Edits:**
-
-* …
-
-
-## source/page-structure/sections.html.erb.md (minor/medium/major changes)
-
-**Sources:**
-
-* [New Version](http://w3c.github.io/wai-tutorials/page-structure/sections/)
-* [Old Version](http://w3.org/wai/tutorials/page-structure/sections/)
-
-**Changes:**
-
-* [Text-only Diff](https://yatil.net/tools/diff/?old=https%3A%2F%2Fraw.githubusercontent.com%2Fw3c%2Fwai-tutorials%2Fecc47f6%2Fsource%2Fpage-structure%2Fsections.html.erb.md&new=https%3A%2F%2Fraw.githubusercontent.com%2Fw3c%2Fwai-tutorials%2Fmaster%2Fsource%2Fpage-structure%2Fsections.html.erb.md)
-* [Rendered HTML Diff](http://services.w3.org/htmldiff?doc1=http%3A%2F%2Fwww.w3.org%2FWAI%2Ftutorials%2Fpage-structure%2Fsections%2F&doc2=http%3A%2F%2Fw3c.github.io%2Fwai-tutorials%2Fpage-structure%2Fsections%2F)
 
 **Technical Changes:**
 
