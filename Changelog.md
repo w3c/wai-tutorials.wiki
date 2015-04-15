@@ -1,1 +1,1 @@
-* [Page Structure Changes April 15th](changelog-page-structure-2015-04-15)
+* [Page Structure Changes April 15th](Changelog-Page-Structure-2015-04-15)
