@@ -62,7 +62,7 @@
 * Some wording changes to have the text flow better
 
 
-## source/page-structure/content.html.erb.md (minor/medium/major changes)
+## Content Structure (medium changes)
 
 **Sources:**
 
@@ -76,14 +76,12 @@
 
 **Technical Changes:**
 
-* …
+* Reformulated definition lists to description lists (HTML5) and added corresponding examples.
+* More clear `<q>` example
 
 **Editorial Edits:**
 
-* …
-
-
-
+* Rewording and minor corrections throughout the page.
 
 ## source/page-structure/in-page-navigation.html.erb.md (minor/medium/major changes)
 
