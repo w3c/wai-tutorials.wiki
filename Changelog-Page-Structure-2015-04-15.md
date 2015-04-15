@@ -17,7 +17,7 @@
 * Wording changes throughout the page
 * Restructured the “why is this important” section
 
-## source/page-structure/sections.html.erb.md (minor/medium/major changes)
+## Page Sections (major changes)
 
 **Sources:**
 
@@ -29,13 +29,17 @@
 * [Text-only Diff](https://yatil.net/tools/diff/?old=https%3A%2F%2Fraw.githubusercontent.com%2Fw3c%2Fwai-tutorials%2Fecc47f6%2Fsource%2Fpage-structure%2Fsections.html.erb.md&new=https%3A%2F%2Fraw.githubusercontent.com%2Fw3c%2Fwai-tutorials%2Fmaster%2Fsource%2Fpage-structure%2Fsections.html.erb.md)
 * [Rendered HTML Diff](http://services.w3.org/htmldiff?doc1=http%3A%2F%2Fwww.w3.org%2FWAI%2Ftutorials%2Fpage-structure%2Fsections%2F&doc2=http%3A%2F%2Fw3c.github.io%2Fwai-tutorials%2Fpage-structure%2Fsections%2F)
 
+
 **Technical Changes:**
 
-* …
+* Added `aria-label/labelledby` in a more prominent way
+* Described default WAI-ARIA roles better
+* Described scoping for `<header>` & `<footer>` elements
+* Added accessibility support note
 
 **Editorial Edits:**
 
-* …
+* Complete rewrite of the page to simplify the content
 
 ## source/page-structure/content.html.erb.md (minor/medium/major changes)
 
