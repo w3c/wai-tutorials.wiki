@@ -9,6 +9,8 @@
 * Address/contact information
 * Autocomplete/tagging in text fields (like Twitter/Facebook)
 * Icon fonts
-* SVG
-* Infographic
+* SVG, including icons
+* Infographics
 * Shopping cart
+* Writing
+* Visual Design
