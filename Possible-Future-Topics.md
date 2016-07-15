@@ -17,5 +17,6 @@
 * "hamburger menu"
 * Keyboard access
 * Focus management
+* Form errors handling
 
 **See also** http://www.w3.org/WAI/EO/changelogs/cl-app-notes#topics
