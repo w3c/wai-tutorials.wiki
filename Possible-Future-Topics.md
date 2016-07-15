@@ -15,5 +15,7 @@
 * Writing
 * Visual Design
 * "hamburger menu"
+* Keyboard access
+* Focus management
 
 **See also** http://www.w3.org/WAI/EO/changelogs/cl-app-notes#topics
