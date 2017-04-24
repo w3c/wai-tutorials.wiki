@@ -1,5 +1,3 @@
-# WAI Tutorials Flavored Markdown
-
 ## Markdown in General
 
 Markdown is a general purpose markup language for web content. It uses simple ASCII characters to denote individual HTML elements. Example:
