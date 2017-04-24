@@ -9,6 +9,14 @@
 * Address/contact information
 * Autocomplete/tagging in text fields (like Twitter/Facebook)
 * Icon fonts
-* SVG
-* Infographic
+* SVG, including icons
+* Infographics
 * Shopping cart
+* Writing
+* Visual Design
+* "hamburger menu"
+* Keyboard access
+* Focus management
+* Form errors handling
+
+**See also** http://www.w3.org/WAI/EO/changelogs/cl-app-notes#topics
