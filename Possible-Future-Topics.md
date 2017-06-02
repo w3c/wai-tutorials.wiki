@@ -19,5 +19,7 @@
 * Focus management
 * Form errors handling
 * Complex visualizations for live generation of graphs/charts
+* Carousels (you have the main shifting controls, but there are other carousel topics)
+* Complex grids with multi-layers of headers
 
 **See also** http://www.w3.org/WAI/EO/changelogs/cl-app-notes#topics
