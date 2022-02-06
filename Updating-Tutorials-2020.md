@@ -1,8 +1,8 @@
-From Eric hand-off March 2020: "The existing Tutorials might be converted into the new design under [the master-2.0 branch](https://github.com/w3c/wai-tutorials/tree/master-2.0), which should be migrated to master at some point."
+From Eric hand-off March 2020: "_The existing Tutorials might be converted into the new design under [the master-2.0 branch](https://github.com/w3c/wai-tutorials/tree/master-2.0), which should be migrated to master at some point._"
 
 ## People resources needed
 with these skills:
-* Accessible coding expertise (and reasonable editing) to process the pull requests and issues.
+* Accessible coding expertise (and reasonable editing) to process the pull requests and issues. _(Not to **do** coding, but to write instructions for accessible code and code snippets.)_
 * Project management to get updates approved by AG and EO.
 * WAI site updating, including Git submodules, symlinks.
 
@@ -21,7 +21,7 @@ with these skills:
 
 * What to do first?
   * Get approval for March 2020 updates and integrate into new site? Then address the other issues?<br>**_or_**
-  * Address all the "easy Pull Requests and issues first, then get approval, then integrate?
+  * Address all the easy and non-controversial pull requests and issues first, then get approval, then integrate?
 
-* What is the best way to review the March 2020 changes, e.g., list, pull request, other?
+* What is the best way to review the changes, e.g., list, pull request, other?
 
