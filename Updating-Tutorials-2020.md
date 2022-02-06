@@ -21,7 +21,7 @@ with these skills:
 
 * What to do first?
   * Get approval for March 2020 updates and integrate into new site? Then address the other issues?<br>**_or_**
-  * Address all the easy and non-controversial pull requests and issues first, then get approval, then integrate?
+  * Address all the high-priority, easy, and non-controversial pull requests and issues first, then get approval, then integrate?
 
 * What is the best way to review the changes, e.g., list, pull request, other?
 
