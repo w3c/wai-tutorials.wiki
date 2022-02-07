@@ -4,7 +4,7 @@ From Eric hand-off March 2020: "_The existing Tutorials might be converted into 
 with these skills:
 * Accessible coding expertise (and reasonable editing) to process the pull requests and issues. _(Not to **do** coding, but to write instructions for accessible code and code snippets.)_
 * Project management to get updates approved by AG and EO.
-* WAI site updating, including Git submodules, symlinks.
+* WAI site updating, including Git submodules, symlinks to integrate into main WAI website.
 
 ## What needs to be done
 * **Update content**
