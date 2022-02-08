@@ -25,3 +25,6 @@ with these skills:
 
 * What is the best way to review the changes, e.g., list, pull request, other?
 
+## PR
+
+This pull request has all the low-hanging fruits and outdated issues fixed. It can be reviewed and merged. I have also provided all information and pull requests for the other repositories that are needed to make the tutorials show up on the page. (Eric) https://github.com/w3c/wai-tutorials/pull/636
