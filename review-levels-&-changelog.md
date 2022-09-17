@@ -16,3 +16,12 @@ _Initial idea -- feel free to suggest different_ Start each change list item wit
 * [significant change]
 * [minor wording only]
 * ... ???
+
+## Dates in footer
+
+All pages should have 
+```
+<p><strong>Date:</strong> Updated @@ Month 2022. First published September 2014. CHANGELOG.</p>
+```
+
+At some point we might add "Up-to-date Month 2023" when we review a page and determine no updates are needed.
