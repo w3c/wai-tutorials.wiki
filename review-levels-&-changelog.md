@@ -40,4 +40,4 @@ All pages should have
 
 At some point we might add "Up-to-date Month 2023" when we review a page and determine no updates are needed.
 
-@@ footer issue
+https://github.com/w3c/wai-tutorials/issues/697
