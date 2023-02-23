@@ -38,6 +38,6 @@ All pages should have
 <p><strong>Date:</strong> Updated @@ Month 2022. First published September 2014. CHANGELOG.</p>
 ```
 
-At some point we might add "Up-to-date as of Month 2023" or "Reviewed on Month 2023" when we review a page and determine no updates are needed.
+When a page is reviewed and determined to be current good practice, add "Up-to-date as of Month 2023" or "Reviewed on Month 2023" [To Do: decide which :-]
 
-https://github.com/w3c/wai-tutorials/issues/697
+footer issue: https://github.com/w3c/wai-tutorials/issues/697
