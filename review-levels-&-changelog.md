@@ -1,12 +1,17 @@
-## 2023 update process & notes
+## 2024 update process & notes
 
-For edits that do not need review (see 'Reviews' section below)
-* Brian merges into master-2.0 as he processes PRs
-* when ready to publish, by Monday at midnight for a Tuesday publication, Brian updates the main page footer Date and the changelog, creates a PR from master-2.0 branch to publication branch with a summary of the changes, assigns it to shawna_slh, adds a link to the PR in [WAI site publication schedule](https://www.w3.org/wiki/WAI_Website_Publication_Schedule)
+There are multiple editors making changes to the Tutorials section, so all changes must be reviewed before being merged to master-2.0.
 
-For edits that might need review:
-* don't merge them into master-2.0 yet
-* Brian lists them in [EO-Plan](https://www.w3.org/WAI/EO/wiki/EO-plan_agenda) under "For discussion" and we'll figure out approach for review
+When a branch is ready to be merged:
+* Create a PR to merge that branch into master-2.0
+  * Ensure the main page footer Date and the changelog have been updated appropriately (see related sections below)
+* Add a label for the review level needed (labels already exist and are based on 'Reviews' section below)
+  * Review level: None
+  * Review level: List only
+  * Review level: Some review
+  * Review level: Working Group Approval
+* If appropriate, add a "Ready to merge" label
+* Coordinate with Shawn to review the PRs
 
 Note:
 Netlify previews are running twice. [example pr](https://github.com/w3c/wai-tutorials/pull/707) One fails set and one works fine. Can ignore that for now. Will clean it up when we get to it.
